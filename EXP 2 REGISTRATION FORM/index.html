@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>REGISTRATION FORM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Registration Form</h2>
+
+    <form>
+        <label for = "fn" class="in">First Name</label>
+        <input id = "fn" type="text" placeholder="ENTER ATLEAST 6 CHARACTERS" required minlength="6">
+
+        <label for = "ln" class="in">Last Name</label>
+        <input id = "ln" type="text" placeholder="ENTER LAST NAME" required>
+
+        <label for = "pass" class="in">Password</label>
+        <input id = "pass" type="password" placeholder="ENTER ATLEAST 6 CHARACTERS" required minlength="6">
+
+        <label for = "emai" class="in">E-mail</label>
+        <input id = "emai" type="email" placeholder="name@domain.com" required>
+
+        <label for = "mn" class="in">Mobile Number</label>
+        <input id = "mn" type="tel" placeholder="ENTER MOBILE NO" pattern="[0-9]{10}" required>
+
+        <label for = "ad" class="in">Address</label>
+        <textarea id = "ad" placeholder="Address"></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

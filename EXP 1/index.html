@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chennai City Map with Hotspots</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Embedded CSS -->
+    <style>
+        iframe {
+            width: 100%;
+            height: 350px;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 style="text-align:center;">Chennai City Map with Hotspots</h1>
+    <!-- Inline CSS used above -->
+
+    <!-- Frame 1 : Wikipedia -->
+    <div class="card">
+        <h2>Wikipedia – Chennai</h2>
+        <iframe src="https://en.wikipedia.org/wiki/Chennai"></iframe>
+    </div>
+
+    <!-- Frame 2 : Chennai Map -->
+    <div class="card">
+        <h2>Chennai Map</h2>
+        <p>Click on the hotspots to explore important places in Chennai:</p>
+
+        <img src="chennai-map.png" usemap="#chennai" class="map-img">
+
+        <!-- Image Map -->
+        <map name="chennai">
+            <area shape="rect" coords="90,60,180,130"
+                  href="https://en.wikipedia.org/wiki/North_Chennai"
+                  target="_blank" alt="North Chennai">
+
+            <area shape="rect" coords="60,140,150,230"
+                  href="https://en.wikipedia.org/wiki/Central_Chennai"
+                  target="_blank" alt="Central Chennai">
+
+            <area shape="rect" coords="100,240,180,330"
+                  href="https://en.wikipedia.org/wiki/South_Chennai"
+                  target="_blank" alt="South Chennai">
+        </map>
+    </div>
+
+</body>
+</html>
